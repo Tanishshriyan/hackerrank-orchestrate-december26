@@ -1,0 +1,17 @@
+.env
+code/.ai_cache/
+code/__pycache__/
+code/evaluation/__pycache__/
+_package_stage*/
+_chat_stage/
+_chat_verify/
+_trace_stage/
+_package_test/
+Microsoft/
+.vscode/
+log.txt
+agent-trace/
+code/evaluation/*.json
+*.zip
+output.csv
+baseline_output.csv
